@@ -1,4 +1,8 @@
 {
+  "nyu": {
+    "gpa": "3.919",
+    "transcript_date": "2026-12-25"
+  },
   "graduate": [
     {
       "slug": "programming-for-biologists",
@@ -6,7 +10,6 @@
       "term": "Fall 2025",
       "grade": "A",
       "code": "BIOL-GA 1007",
-      "status": "Completed",
       "description": "Python and Linux for biological data analysis, including file processing, reusable functions, and debugging. Sequence analysis with Biopython and BLAST; data handling and visualization with NumPy, pandas, and SciPy."
     },
     {
@@ -15,7 +18,6 @@
       "term": "Fall 2025",
       "grade": "A",
       "code": "BIOL-GA 2030",
-      "status": "Completed",
       "description": "Statistical analysis in R, from experimental design and hypothesis testing to regression and ANOVA. Bootstrap and permutation methods, with attention to model assumptions, uncertainty, and interpretation of biological data."
     },
     {
@@ -24,7 +26,6 @@
       "term": "Fall 2025",
       "grade": "A",
       "code": "BIOL-GA 1132",
-      "status": "Completed",
       "description": "Genomic approaches to population history, migration, and natural selection. Analysis of linkage disequilibrium, population structure, and admixture in R, connecting patterns of genetic variation with evolutionary processes."
     },
     {
@@ -33,7 +34,6 @@
       "term": "Spring 2026",
       "grade": "A",
       "code": "BIOL-GA 1009",
-      "status": "Completed",
       "description": "Relational database design and SQL queries with MySQL and SQLite. Biological data mining through clustering, classification, and regression, including applications to gene-function prediction and integration of genomic information."
     },
     {
@@ -42,7 +42,6 @@
       "term": "Spring 2026",
       "grade": "A−",
       "code": "BIOL-GA 1129",
-      "status": "Completed",
       "description": "Critical reading of research on speciation, genome evolution, phylogenomics, and genotype–phenotype relationships. Evaluation of figures and analytical evidence, alongside literature synthesis and scientific writing."
     },
     {
@@ -54,7 +53,6 @@
       "project_url": "/research/#nlr-expression",
       "project_label": "Read the course-project overview",
       "work": [],
-      "status": "Completed",
       "description": "Sequencing workflows on Linux and HPC, including SLURM, quality control, alignment, and quantification. An individual pine RNA-seq project on NLR expression, using Salmon/tximport, DESeq2, Mfuzz, and WGCNA, with R Markdown documentation and a Shiny dashboard."
     },
     {
@@ -62,16 +60,23 @@
       "title": "Population Genetics and Evolutionary Biology for Bioinformatics",
       "code": "BI-GY 7693",
       "term": "Fall 2026",
-      "status": "In progress",
-      "description": "Comparative and population-genomic approaches to evolutionary questions: phylogenetic reconstruction, orthology, synteny, population structure, and adaptation. Interpretation of genomic variation in studies of traits and disease."
+      "description": "Comparative and population-genomic approaches to evolutionary questions: phylogenetic reconstruction, orthology, synteny, population structure, and adaptation. Interpretation of genomic variation in studies of traits and disease.",
+      "grade": "A"
     },
     {
       "slug": "machine-learning",
       "title": "Machine Learning in Medicine and Biology",
       "code": "BIOL-GA 1133",
       "term": "Fall 2026",
-      "status": "In progress",
-      "description": "Predictive modeling for biological and medical data, including regression, classification, decision trees, random forests, support vector machines, and neural networks. Model selection, cross-validation, and assessment of generalization and limitations."
+      "description": "Regression and classification for biological data. To distinguish seven dry bean varieties from seed size and shape, we imputed missing measurements with chained equations and compared six classifiers using stratified five-fold cross-validation. We used grouped permutation importance to assess which traits the model relied on, a method that also applies to species identification from leaf measurements.",
+      "grade": "A",
+      "description_id": "machine-learning-project"
+    },
+    {
+      "slug": "artificial-intelligence-in-genomics",
+      "title": "Artificial Intelligence in Genomics",
+      "code": "BMIN-GA 4551",
+      "term": "Spring 2027"
     }
   ],
   "undergraduate_groups": [

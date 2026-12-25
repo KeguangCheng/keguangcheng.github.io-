@@ -15,6 +15,11 @@
 .personal-photo img { width: 100%; height: auto; border-radius: 6px; }
 .personal-photo figcaption { text-align: left; }
 .cv-contact { font-size: .9em; }
+.academic-references section { padding: 1.2rem 0; break-inside: avoid; }
+.academic-references section + section { border-top: 1px solid var(--global-border-color); }
+.academic-references h3 { margin: 0 0 .4rem; font-size: 1.05em; }
+.academic-references p { margin: 0 0 .35rem; font-size: .9em; }
+.academic-references a { font-size: .9em; }
 @media (max-width: 600px) {
   .profile-actions { align-items: flex-start; }
   .profile-actions .contact-link { flex-basis: 100%; margin-top: .4rem; margin-left: 0; }
@@ -82,6 +87,10 @@ html[data-theme="dark"] {
 @media (min-width: 701px) { .interest-entry h3 { min-height: 2.7em; } }
 @media (min-width: 925px) { .interests-page .page { padding-right: 0; } }
 @media (max-width: 700px) { .interest-list { grid-template-columns: 1fr; gap: 1.3rem; } }
+.course-entry { scroll-margin-top: 5rem; }
+.course-description[id] { scroll-margin-top: 11rem; }
+.course-entry--plain { padding: 1rem .25rem 1rem 1.35rem; }
+.course-entry--plain .course-term { margin-left: 0; }
 .course-entry { border-bottom: 1px solid var(--global-border-color); }
 .course-entry summary { padding: 1rem .25rem; cursor: pointer; }
 .course-entry summary:hover, .course-entry summary:focus-visible { color: var(--global-link-color); }
@@ -89,7 +98,8 @@ html[data-theme="dark"] {
 .course-term { display: block; margin: .35rem 0 0 1.1rem; color: var(--global-text-color-light); font-size: .78em; }
 .course-description { padding: .15rem 1.1rem .6rem; }
 .course-description p { font-size: .92em; }
-.course-description .entry-meta { font-size: .78em; }
+.training-list .entry-meta { display: block; margin: .2rem 0 .5rem; }
+.training-list li + li { margin-top: .8rem; }
 .skills-evidence dt { font-weight: 600; margin-top: 1.3rem; }
 .skills-evidence dd { margin: .45rem 0 0; }
 .transcript-list section { padding: .75rem 0 1.3rem; border-bottom: 1px solid var(--global-border-color); }

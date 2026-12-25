@@ -8,7 +8,8 @@ redirect_from:
 ---
 
 <div class="profile-actions cv-actions">
-  <a class="btn btn--primary" href="{{ '/files/CV_Keguang_Cheng.pdf' | relative_url }}" download>Download CV (PDF)</a>
+  <a class="btn btn--primary" href="{{ '/files/CV_Keguang_Cheng.pdf' | relative_url }}?v=2026-12-25-3" download>Download CV (PDF)</a>
+  <a class="btn btn--inverse" href="#academic-references">Academic References</a>
 </div>
 
 <p class="cv-contact"><strong>Keguang Cheng</strong> · <a href="mailto:kc6376@nyu.edu">kc6376@nyu.edu</a></p>
@@ -18,18 +19,22 @@ redirect_from:
 ### New York University
 
 **M.S., Biology (General Biology)** · New York, NY, USA · 2025–present · Expected May 2027<br>
-GPA: **3.889/4.0**
+{% include nyu-gpa.html %}
 
-Selected coursework: Machine Learning in Medicine and Biology; Biological Databases & Datamining; Applied Genomics; Statistics in Biology; Programming for Biologists.
+Selected courses include [Machine Learning in Medicine and Biology]({{ "/courses/#machine-learning-project" | relative_url }}), Biological Databases & Datamining, Applied Genomics, Statistics in Biology and Programming for Biologists.
 
 ### Beijing Forestry University
 
 **B.S., Biological Sciences (National Science Base)** · Beijing, China · July 2024<br>
 GPA: **3.75/4.0**
 
-### Additional training — Fudan University
+### Additional training
 
-Graduate International Summer School of Life Sciences · Shanghai, China
+**New York University**
+
+{% include nyu-training.html compact=true %}
+
+**Fudan University** · Graduate International Summer School of Life Sciences · Shanghai, China
 
 - Evolution and Biological Big Data, August 2025
 - Genetics and Developmental Biology, July 2025
@@ -40,27 +45,34 @@ Graduate International Summer School of Life Sciences · Shanghai, China
 
 {% include publications-list.html %}
 
-### Manuscripts in preparation
+### First-author manuscripts
 
 {% include manuscripts-list.html compact=true %}
 
 ## Research experience
 
-### Organ identity and development in *Podostemum ceratophyllum*
+### Gene expression during aril development in *Taxus*
 
-**Research project, New York Botanical Garden** · May 2026–present<br>
+**Research project, New York Botanical Garden** · December 2026–present<br>
+Advisor: [Cecilia Zumajo](https://cezumajo.github.io/)
+
+- Planning a comparison of RNA-seq data from *Taxus baccata* and *T. mairei* to identify genes associated with aril development across tissues and developmental stages.
+
+### Organ identity and gene expression in *Podostemum ceratophyllum*
+
+**Research project, New York Botanical Garden** · May–December 2026<br>
 Advisor: Cecilia Zumajo
 
-- Investigating the developmental basis of unusual organ morphology through comparative analysis of root, leaf, and whole-plant RNA-seq data.
-- Developed the literature review and computational analysis plan; used Trinity-based de novo assembly and transcriptome quality assessment to establish a reference for developmental gene-expression analysis.
-- Screened developmental regulators using reciprocal BLAST to guide planned phylogenetic validation and root–leaf expression comparisons aimed at resolving organ homology.
+- Assembled a reference transcriptome and identified 5,069 differentially expressed genes between pooled root and non-root samples.
+- Found higher *STM* expression in roots without broader enrichment of shoot meristem markers.
+- Modeled gene family evolution across 19 plant genomes and estimated that gene families gained and lost copies 1.8 times as fast in aquatic lineages as in terrestrial lineages.
 
 ### NLR gene-family evolution in gymnosperms
 
 **Independent researcher, Beijing Forestry University** · March 2023–present<br>
 Advisor: Pingli Liu
 
-- Classified NLRs across 29 gymnosperm genomes by domain architecture; reconstructed phylogenies under alternative classifications, addressing long-branch attraction and incorporating angiosperm and algal sequences.
+- Classified NLRs across 36 gymnosperm genomes by domain architecture; reconstructed phylogenies under alternative classifications, addressing long-branch attraction and incorporating angiosperm and algal sequences.
 - Resolved a large, strongly supported lineage outside the canonical TNL, RNL, and CNL classes, positioned between TNL and non-TNL clades in phylogenetic analyses.
 - Mapped NLR loci and gene clusters; observed concentration on a single chromosome in multiple gymnosperm species and tested chromosome-level enrichment.
 
@@ -115,3 +127,16 @@ Advisor: Qiang Weng
 - BJFU Outstanding Student Scholarship, 2021 and 2023.
 - Second Prize, 9th Beijing University Student Biology Knowledge Competition, 2023.
 - Third Prize, Beijing University Student Biology Experimental Design Competition, 2022 and 2023.
+
+## Academic References
+{: #academic-references }
+
+<div class="academic-references">
+{% for person in site.data.academic_references %}
+  <section>
+    <h3>{{ person.name | escape }}</h3>
+    <p>{{ person.title | escape }}<br>{{ person.unit | escape }}<br>{{ person.institution | escape }}</p>
+    <a href="mailto:{{ person.email }}">{{ person.email }}</a>
+  </section>
+{% endfor %}
+</div>

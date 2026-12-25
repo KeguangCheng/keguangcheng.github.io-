@@ -27,14 +27,14 @@ http://127.0.0.1:4000
 详细修改位置与示例见 `CONTENT_GUIDE.md`。
 
 - `_pages/about.md`：首页简介和研究亮点。
-- `_pages/research.md`：包含 NYBG 在研项目的科研经历。
+- `_pages/research.md`：NYBG 红豆杉假种皮筹备项目、角叶川苔草项目等科研经历。
 - `_pages/interests.html` 与 `_data/interests.yml`：独立的研究兴趣页面，桌面端三个方向横向排列。
 - `_pages/courses.html` 与 `_data/courses.json`：可展开课程、GPA、作业链接；`_data/skills.yml`：技能区与网页 CV 共用文案。
 - `_data/manuscripts.yml`：两篇第一作者未发表稿件及其状态。
-- `files/transcripts/`：按本人要求提供的原始成绩单 PDF，未作修改。
+- `files/transcripts/`：两校原始成绩单 PDF。收到新版 NYU 成绩单后，核对 BI-GY 7693 和累计 GPA，更新成绩单日期。
 - `local/materials/素材说明.md`：照片与课程作业的目录、命名和说明模板。
 - `_data/publications.yml`：论文信息，论文页和 CV 共用。
-- `_pages/experience.md`：实习、暑校和技能。
+- `_pages/experience.md`：实习和暑校。NYU 培训与课程页、网页 CV 共用 `_data/nyu_training.yml`。
 - `_pages/cv.md`：网页简历，提供 PDF 简历下载。
 - `files/CV_Keguang_Cheng.pdf`：由 Formatted 版 Word 转换的 PDF，供 CV 页面下载；Word 源文件仅保留在本地，不随网站上传。
 - `_pages/personal.md`：About Me，介绍个人爱好和研究伙伴初一。

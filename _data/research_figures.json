@@ -1,8 +1,26 @@
 [
   {
+    "id": "taxus",
+    "ref": "giordano-2024",
+    "src": "/images/research/taxus-baccata-arils.jpg",
+    "width": 696,
+    "height": 580,
+    "crop_width": 696,
+    "crop_height": 580,
+    "caption": "<em>Taxus baccata</em> seeds surrounded by red arils.",
+    "alt": "Illustration of a yew branch with four red arils, each partly enclosing a seed.",
+    "credit": "Illustration by C. Giordano / EUFORGEN.",
+    "authors": "Giordano, C.",
+    "year": 2024,
+    "title": "Mature arils.",
+    "source": "EUFORGEN",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mature_arils.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
     "id": "podostemum",
     "ref": "wood-2017",
-    "number": 1,
     "src": "/images/research/podostemum-wood-freeman-2017-fig1.jpg",
     "width": 1601,
     "height": 585,
@@ -25,7 +43,6 @@
   {
     "id": "gymnosperms",
     "ref": "fossdal-2024",
-    "number": 2,
     "src": "/images/research/gymnosperms-fossdal-2024-fig1.jpg",
     "width": 800,
     "height": 441,
@@ -47,7 +64,6 @@
   {
     "id": "tetracentron",
     "ref": "liu-2020",
-    "number": 3,
     "src": "/images/research/tetracentron-liu-2020-fig1.png",
     "width": 1200,
     "height": 981,
@@ -69,7 +85,6 @@
   {
     "id": "pinus",
     "ref": "li-2025",
-    "number": 4,
     "src": "/images/research/pinus-li-2025-fig2.jpg",
     "width": 1376,
     "height": 508,

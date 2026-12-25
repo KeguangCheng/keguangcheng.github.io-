@@ -8,7 +8,7 @@
 - title: "Statistical training"
   description: "Hypothesis testing; linear and logistic regression; ANOVA; PCA; bootstrap and permutation tests; false discovery rate control."
 - title: "Machine learning"
-  description: "Scikit-learn, classification, and cross-validation."
+  description: "Model comparison in scikit-learn, imputation of missing data, stratified cross-validation and grouped permutation importance for correlated traits."
 - title: "Wet-lab methods"
   description: "RT-PCR, gel electrophoresis, fluorescence staining, and Western blot."
 - title: "Field methods"

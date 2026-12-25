@@ -50,6 +50,11 @@ I prepared **132 plant specimens** and compiled a plant identification guide. Th
 {% include fieldwork-gallery.html group="botany" %}
 
 ## Additional academic training
+{: #additional-training }
+
+**New York University**
+
+{% include nyu-training.html %}
 
 **Fudan University — Graduate International Summer School of Life Sciences**<br>
 Shanghai, China

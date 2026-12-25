@@ -1,0 +1,9 @@
+<ul class="training-list">
+  {% for program in site.data.nyu_training %}
+  <li>
+    <strong><a href="{{ program.url }}">{{ program.title | escape }}</a></strong>
+    <span class="entry-meta">{{ program.detail | escape }} · {{ program.date }}</span>
+    {% unless include.compact %}<p>{{ program.description | escape }}</p>{% endunless %}
+  </li>
+  {% endfor %}
+</ul>
